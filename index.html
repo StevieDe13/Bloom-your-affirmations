@@ -4,8 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bloom big — Your Affirmations v2.5</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bloom">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4EEXQ2NVYC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4EEXQ2NVYC');</script>
 <style>
+  .footer-links { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+  .footer-links a { color: var(--muted); text-decoration: none; transition: color .2s; }
+  .footer-links a:hover { color: var(--violet); }
   :root {
     --bg: #0f0c1a;
     --surface: #1a1628;
@@ -1170,7 +1179,7 @@ function openGame() {
   document.body.style.overflow = 'hidden';
   document.getElementById('gameOverlay').scrollTop = 0;
   gHideAllPanels();
-  document.getElementById('gHubArea').style.display = 'none';
+  document.getElementById('gHubArea').style.display = 'block';
 }
 
 function closeGame() {
@@ -1901,6 +1910,25 @@ function l5TapBalloon(balloon,word) {
 
   </div>
 </div>
+
+<footer style="position:relative;z-index:1;text-align:center;padding:20px 24px 32px;font-size:0.72rem;color:var(--muted);border-top:1px solid var(--border);">
+  <div class="footer-links">
+    <a href="https://rate-radar-topaz.vercel.app">💳 RateRadar</a>
+    <a href="https://taxmate-au.vercel.app">🦘 TaxMate</a>
+    <a href="https://mortgagemate-rho.vercel.app">🏡 MortgageMate</a>
+    <a href="https://healthmate-nine-mu.vercel.app">🩺 HealthMate</a>
+    <a href="https://supermate-lac.vercel.app">🏦 SuperMate</a>
+    <a href="https://businessmate-au.vercel.app">💼 BusinessMate</a>
+    <a href="https://cvmate-au.vercel.app">📄 CVMate</a>
+    <a href="https://investmate-au.vercel.app">📈 InvestMate</a>
+    <a href="https://legalmate-au.vercel.app">⚖️ LegalMate</a>
+    <a href="https://aura-homes-beta.vercel.app">🏠 Aura Homes</a>
+    <a href="https://truth-app-inky.vercel.app">🔍 The Truth App</a>
+    <a href="https://builtbysteviede.vercel.app">✦ Easy AI Suite</a>
+  </div>
+  <p class="ea-disclaimer" style="margin:8px auto 4px;max-width:600px;line-height:1.55;font-size:0.67rem;">General information and guidance only. Built by Easy AI; we accept no liability for decisions made using this tool.</p>
+  <p>© 2026 Bloom · Built by <a href="https://builtbysteviede.vercel.app" style="color:var(--violet);text-decoration:none;">@builtbysteviede</a></p>
+</footer>
 
 </body>
 </html>
